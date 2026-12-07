@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/smm-services.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
