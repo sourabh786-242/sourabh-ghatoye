@@ -7,3 +7,12 @@
     }
   ]
 }
+{
+  "redirects": [
+    {
+      "source": "insights.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
