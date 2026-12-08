@@ -4,11 +4,7 @@
       "source": "/smm-services.html",
       "destination": "/",
       "permanent": true
-    }
-  ]
-}
-{
-  "redirects": [
+    },
     {
       "source": "insights.html",
       "destination": "/",
