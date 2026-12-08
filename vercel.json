@@ -6,7 +6,7 @@
       "permanent": true
     },
     {
-      "source": "insights.html",
+      "source": "/insights.html",
       "destination": "/",
       "permanent": true
     }
